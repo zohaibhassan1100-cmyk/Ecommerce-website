@@ -20,7 +20,7 @@ const SupplierPublicProfile = () => {
   if (loading) return <div className="flex justify-center py-20"><div className="animate-spin w-10 h-10 border-4 border-primary border-t-transparent rounded-full"/></div>;
   if (!data) return <div className="text-center py-20"><p className="text-secondary">Supplier not found</p><Link to="/products" className="text-primary hover:underline block mt-2">Browse Products</Link></div>;
 
-  const base = 'http://localhost:5000';
+  const base = 'https://ecommerce-website-lyart-ten.vercel.app';
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-8">

@@ -94,7 +94,7 @@ const SupplierProducts = () => {
               {loading ? <tr><td colSpan={7} className="text-center py-12 text-gray-400">Loading...</td></tr> :
                products.length === 0 ? <tr><td colSpan={7} className="text-center py-12 text-gray-400">No products yet. Add your first product!</td></tr> :
                products.map(p => {
-                const img = p.image?.startsWith('/uploads') ? `http://localhost:5000${p.image}` : (p.image || null);
+                const img = p.image?.startsWith('/uploads') ? `https://ecommerce-website-lyart-ten.vercel.app${p.image}` : (p.image || null);
                 return (
                   <tr key={p.id} className={`hover:bg-gray-50 ${!p.is_active ? 'opacity-60' : ''}`}>
                     <td className="px-4 py-3">

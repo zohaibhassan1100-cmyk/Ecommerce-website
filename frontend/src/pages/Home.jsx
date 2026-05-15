@@ -152,7 +152,7 @@ const DealsSection = () => {
 
   const deals = dealData?.items?.length ? dealData.items.map(item=>({
     name:item.name, discount:`-${item.discount_percent}%`,
-    image:item.image?.startsWith('/uploads')?`http://localhost:5000${item.image}`:watchImg,
+    image:item.image?.startsWith('/uploads')?`https://ecommerce-website-lyart-ten.vercel.app${item.image}`:watchImg,
     id:item.product_id
   })) : staticDeals;
 
@@ -280,7 +280,7 @@ const RecommendedItems = ({products}) => {
   const navigate = useNavigate();
   const items = products.length ? products.slice(0,10).map(p=>({
     price:parseFloat(p.price).toFixed(2), desc:p.name,
-    image:p.image?.startsWith('/uploads')?`http://localhost:5000${p.image}`:staticRec[0].image, id:p.id
+    image:p.image?.startsWith('/uploads')?`https://ecommerce-website-lyart-ten.vercel.app${p.image}`:staticRec[0].image, id:p.id
   })) : staticRec;
   return (
     <section className="mt-6">
@@ -314,7 +314,7 @@ const ServicesSection = () => {
         {services.slice(0,4).map((s,i)=>(
           <div key={s.id||i} className="bg-white border border-shade-border rounded-lg overflow-hidden group cursor-pointer hover:shadow-md transition-shadow">
             <div className="h-32 overflow-hidden relative">
-              <img src={s.image&&s.image.startsWith('/uploads')?`http://localhost:5000${s.image}`:(imgMap[i]||maskBg1)} alt={s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+              <img src={s.image&&s.image.startsWith('/uploads')?`https://ecommerce-website-lyart-ten.vercel.app${s.image}`:(imgMap[i]||maskBg1)} alt={s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"/>
             </div>
             <div className="p-4 relative">

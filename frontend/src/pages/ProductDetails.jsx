@@ -100,7 +100,7 @@ const ProductDetails = () => {
     </div>
   );
 
-  const base = 'http://localhost:5000';
+  const base = 'https://ecommerce-website-lyart-ten.vercel.app';
   const imgSrc = product.image?.startsWith('/uploads') ? `${base}${product.image}` : product.image;
   const images = imgSrc ? [imgSrc, imgSrc, imgSrc, imgSrc] : [];
   const discount = product.old_price ? Math.round((1 - product.price/product.old_price)*100) : 0;

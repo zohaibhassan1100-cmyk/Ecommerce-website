@@ -66,7 +66,7 @@ const AdminSuppliers = () => {
                 <tr key={s.id} className="hover:bg-gray-50">
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-2">
-                      {s.logo ? <img src={`http://localhost:5000${s.logo}`} alt="" className="w-8 h-8 rounded-full object-cover" /> : <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xs">{s.company_name?.[0]}</div>}
+                      {s.logo ? <img src={`https://ecommerce-website-lyart-ten.vercel.app${s.logo}`} alt="" className="w-8 h-8 rounded-full object-cover" /> : <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xs">{s.company_name?.[0]}</div>}
                       <div>
                         <p className="font-medium text-gray-800 text-sm">{s.company_name}</p>
                         <p className="text-xs text-gray-400">{s.website || '-'}</p>
@@ -119,7 +119,7 @@ const AdminSuppliers = () => {
             </div>
             <div className="p-5 space-y-4">
               <div className="flex items-center gap-3">
-                {selected.logo ? <img src={`http://localhost:5000${selected.logo}`} alt="" className="w-14 h-14 rounded-xl object-cover" /> : <div className="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xl">{selected.company_name?.[0]}</div>}
+                {selected.logo ? <img src={`https://ecommerce-website-lyart-ten.vercel.app${selected.logo}`} alt="" className="w-14 h-14 rounded-xl object-cover" /> : <div className="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xl">{selected.company_name?.[0]}</div>}
                 <div>
                   <h4 className="font-bold text-gray-800">{selected.company_name}</h4>
                   <div className="flex items-center gap-1">{selected.is_verified ? <span className="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full flex items-center gap-1"><CheckCircle className="w-3 h-3"/>Verified</span> : <span className="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded-full">Pending</span>}</div>

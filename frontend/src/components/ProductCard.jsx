@@ -7,7 +7,7 @@ const ProductCard = ({ product }) => {
   const { addToCart } = useCart();
   const navigate = useNavigate();
   const imgSrc = product.image?.startsWith('/uploads')
-    ? `http://localhost:5000${product.image}`
+    ? `https://ecommerce-website-lyart-ten.vercel.app${product.image}`
     : (product.image || null);
   const discount = product.old_price ? Math.round((1 - product.price / product.old_price) * 100) : 0;
 

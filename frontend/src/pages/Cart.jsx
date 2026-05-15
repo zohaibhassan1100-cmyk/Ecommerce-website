@@ -44,7 +44,7 @@ const Cart = () => {
         {/* Cart Items */}
         <div className="lg:col-span-2 space-y-4">
           {cart.items.map((item) => {
-            const img = item.image?.startsWith('/uploads') ? `http://localhost:5000${item.image}` : (item.image || 'https://via.placeholder.com/100');
+            const img = item.image?.startsWith('/uploads') ? `https://ecommerce-website-lyart-ten.vercel.app${item.image}` : (item.image || 'https://via.placeholder.com/100');
             return (
               <div key={item.id} className="bg-white rounded-xl border border-gray-200 p-4 flex gap-4">
                 <img src={img} alt={item.name} className="w-20 h-20 object-contain rounded-lg bg-gray-50 p-2" />

@@ -61,7 +61,7 @@ cd backend
 npm install
 npm run dev
 ```
-✅ Runs on: http://localhost:5000
+✅ Runs on: https://ecommerce-website-lyart-ten.vercel.app
 
 ### Step 3 — Frontend
 

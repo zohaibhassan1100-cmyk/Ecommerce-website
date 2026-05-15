@@ -117,7 +117,7 @@ const AdminOrders = () => {
                   <p className="font-medium text-gray-700 mb-2 text-sm">Items</p>
                   <div className="space-y-2">
                     {orderItems.map(item => {
-                      const img = item.image?.startsWith('/uploads') ? `http://localhost:5000${item.image}` : (item.image || 'https://via.placeholder.com/50');
+                      const img = item.image?.startsWith('/uploads') ? `https://ecommerce-website-lyart-ten.vercel.app${item.image}` : (item.image || 'https://via.placeholder.com/50');
                       return (
                         <div key={item.id} className="flex items-center gap-3 bg-gray-50 p-2 rounded-lg">
                           <img src={img} alt={item.name} className="w-10 h-10 object-contain rounded" />

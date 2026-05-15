@@ -79,7 +79,7 @@ const AdminProducts = () => {
             <tbody className="divide-y divide-gray-100">
               {loading ? <tr><td colSpan={7} className="text-center py-12 text-gray-400">Loading...</td></tr> :
               products.map(p => {
-                const img = p.image?.startsWith('/uploads') ? `http://localhost:5000${p.image}` : (p.image || 'https://via.placeholder.com/50');
+                const img = p.image?.startsWith('/uploads') ? `https://ecommerce-website-lyart-ten.vercel.app${p.image}` : (p.image || 'https://via.placeholder.com/50');
                 return (
                   <tr key={p.id} className="hover:bg-gray-50">
                     <td className="px-4 py-3"><img src={img} alt={p.name} className="w-10 h-10 object-contain rounded-lg bg-gray-100 p-1" /></td>
